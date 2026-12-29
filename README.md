@@ -1,25 +1,27 @@
-# cnfjlhj · 睡小觉
+# Haijian Lu · 睡小觉
 
-I'm a PhD student at Xidian University. I study how AI agents learn during search.
+I'm a PhD student at Xidian University. I study how AI agents learn while searching for solutions to mathematical problems.
 
-**If we could bring an earlier model back and show it what we've discovered since, what would it try next?** That's the question behind [PAST](https://cnfjlhj.github.io/PAST/).
+**What should an agent keep from a search?** In FormalEvolve we kept several ways to state a theorem. In PAST we started keeping earlier versions of the agent itself.
 
-## Research
+### Research
 
-- **[PAST](https://github.com/cnfjlhj/PAST) · ICLR 2027**
+**[FormalEvolve](https://github.com/cnfjlhj/formalevolve) · EMNLP 2026**
 
-  We can resume training from an earlier policy while keeping the latest solutions. [Watch the two-minute tour](https://cnfjlhj.github.io/PAST/#video-overview) or [explore the results](https://cnfjlhj.github.io/PAST/#results).
-- **[FormalEvolve](https://github.com/cnfjlhj/formalevolve) · EMNLP 2026**
+A theorem prover can get stuck on one Lean statement and find a proof for another that expresses the same mathematics. We search for alternative formulations and give the prover a fixed budget to try them. [Paper](https://aclanthology.org/2026.findings-emnlp.317/) · [Try it with a mock generator](https://github.com/cnfjlhj/formalevolve#offline-smoke-test)
 
-  Two Lean statements can express the same mathematics and still lead a prover down different paths. We search for several formalizations and test how they affect proof search. [Read the paper](https://aclanthology.org/2026.findings-emnlp.317/)
+**[PAST](https://github.com/cnfjlhj/PAST) · ICLR 2027**
 
-## Working with AI
+What would an earlier policy try if it could see the solutions we found after we stopped training it? PAST restores that policy and its optimizer, then lets it learn from fresh attempts. [Two-minute tour](https://cnfjlhj.github.io/PAST/#video-overview) · [Results](https://cnfjlhj.github.io/PAST/#results) · [CPU example](https://github.com/cnfjlhj/PAST#try-the-selector-on-cpu)
 
-写论文、读文章、做实验，我每天都在用 AI。一天忙完，我常常想，**这次任务做完，我自己学会了什么？**
+### 我自己又学到了什么？
 
-- [AI 协作手册](https://github.com/cnfjlhj/ai-collab-playbook) · [我怎样和 AI 一起做研究，哪些判断留给自己](https://github.com/cnfjlhj/ai-collab-playbook/blob/main/docs/phd-ai-collab.md)。
-- [completion-learn](https://github.com/cnfjlhj/completion-learn) · 任务结束后复盘自己的判断、协作过程和工具。
-- [research-intel](https://github.com/cnfjlhj/research-intel) · 把值得反复读的论文整理成可回看的 HTML 档案。
-- [幕布 CLI](https://github.com/cnfjlhj/cli-anything-mubu) · 让 Agent 从终端查找和整理幕布笔记。
+读论文时，AI 可以很快把一张表讲明白。我更在意的是，合上那份解释，下次遇到类似的实验，我能不能自己看出比较哪里不公平。
 
-[个人博客](https://cnfjlhj-blog.pages.dev/) · [Human Finds a Way](https://github.com/cnfjlhj/human-finds-a-way) · [协作工具与 Skills](https://github.com/cnfjlhj/ai-collab-playbook/tree/main/skills/full)
+我把平时怎么读、怎么写、怎么跟 Agent 分工，写进了[《我在日常是如何与 AI 协作的？》](https://github.com/cnfjlhj/ai-collab-playbook/blob/main/docs/phd-ai-collab.md)。几件经常用得上的工具也拆出来了。
+
+- 读论文 → [按方向筛选和精读](https://github.com/cnfjlhj/research-intel) · [用幕布整理笔记](https://github.com/cnfjlhj/cli-anything-mubu)
+- 写论文 → [对照原稿改掉套话](https://github.com/cnfjlhj/writing-anti-ai) · [投稿前检查论据](https://github.com/cnfjlhj/paper-review-pipeline)
+- 做完一件事 → [回看当天的对话](https://github.com/cnfjlhj/agent-daily-review) · [想想下次会改哪个判断](https://github.com/cnfjlhj/completion-learn)
+
+[个人博客](https://cnfjlhj-blog.pages.dev/) · [随笔《Human Finds a Way》](https://github.com/cnfjlhj/human-finds-a-way) · [AI 协作手册与工具目录](https://github.com/cnfjlhj/ai-collab-playbook)
